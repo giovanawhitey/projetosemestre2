@@ -1,0 +1,379 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&display=swap');
+
+html {
+    scroll-behavior: smooth;
+
+    }
+    
+html,
+body {
+    height: 100%;
+}
+
+body {
+    
+    background: #f1f1f1;
+    color: #111;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    overflow-y: scroll;    
+}
+
+body::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+}
+
+header {
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    position: relative;
+    font-size: 2vw;
+}
+
+.logo {
+    height: 80px;
+    display: flex;
+    position: absolute;
+    left: 1vw;
+    align-items: center;
+    top: 2px;        /* desce para baixo */
+}
+
+.logo img {
+    height: 70px;     /* aumenta o tamanho */
+    width: auto;
+}
+
+.menu {
+    display: flex;
+    gap: 3vw;
+    font-size: 1.3vw;
+}
+
+.menu a {
+    color: #0f326e;
+    text-decoration: none;
+    margin-top: 1vw;
+}
+
+.menu a:hover {
+    transform: translateY(-2px);
+    transition: 0.4s ease-in-out;
+    color: #768859;
+}
+
+nav a.ativo {
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+}
+
+.loginCadastro {
+    position: absolute;
+    right: 3vw;
+    display: flex;
+    gap: 2vw;
+    font-size: 1.3vw;
+    align-items: center;
+}
+
+.loginCadastro a {
+    text-decoration: none;
+    background-color: #d6edb1;
+    color: #000000;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    border-color: #5e6e45;
+}
+
+.loginCadastro a:hover {
+    background-color: #5e6e45;
+    color: #f1f1f1;
+     transition: 0.4s ease-in-out;
+}
+
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+.section1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    color: #111111;
+}
+
+.texto-principal {
+    font-weight: 500;
+    font-size: 3vw;
+    width: 60%;
+    margin-top: 5vw;
+    color: #111111;
+}
+
+#cor-diferente-verde {
+    color: #768859;
+}
+
+#cor-diferente-azul {
+    color: #0f326e;
+}
+
+.imagem-predios {
+    position: relative;
+}
+
+.imagem-predios img {
+    border-radius: 2vw;
+    position: absolute;
+    left: -25vw;
+    top: 7vw;
+    width: 50vw;
+    height: 28.64vw;
+    border-radius: 2vw;
+}
+
+.container {
+    width: 62.5vw;
+    height: 23.02vw;
+    background-color: #0f326e;
+    border-radius: 2vw;
+    margin-top: 15vw;
+}
+
+.descricao {
+    font-size: 2.1vw;
+    color: #000000;
+    width: 55%;
+    margin: 3vw auto;
+    margin-bottom: 3vw;
+}
+
+.btn-saibamais {
+    height: 3vw;
+    width: 11vw;
+    background: #0f326e;
+    color: #f1f1f1;
+    border: none;
+    border-radius: 0.8vh;
+    font-size: 1.2vw;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-saibamais:hover {
+    color: #eaeae6;
+    transition: 0.3s ease-in-out;
+    box-shadow: 1px 1px 10px #666;
+}
+
+.btn-saibamais:active {
+    color: #eaeae6;
+    transition: 0.3s ease-in-out;
+    background-color: hsl(0, 0%, 50%);
+}
+
+.section2 {
+    text-align: center;
+    margin-bottom: 10vh;
+    margin-top: 10vw;
+}
+
+.titulo-secao {
+    font-size: 3vw;
+    font-weight: bold;
+    color: #0A1F44;
+    margin-bottom: 2vh;
+}
+
+.sobre {
+    height: 20vw;
+    gap: 2vw;
+    display: flex;
+    flex-direction: column;
+}
+
+.texto-secao {
+    font-size: 2vw;
+    width: 100%;
+    margin: 0 auto 5vh auto;
+    color: #000000;
+}
+
+.servico {
+    background-color: #0A1F44;
+    height: 34vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2vw;
+    margin-bottom: 5vh;
+    margin-top: 5vw;
+}
+
+.servico h2 {
+    color: #f1f1f1;
+    font-size: 3vw;
+}
+
+.servico p {
+    color: #f1f1f1;
+    font-size: 1.6vw;
+    width: 70%;
+}
+
+.titulo-secao-membros {
+    font-size: 2vw;
+    font-weight: bold;
+    color: #6E8757;
+    margin-bottom: 4vh;
+}
+
+.membros {
+    display: grid;
+    grid-template-columns: repeat(3, 0.2fr);
+    gap: 4vh;
+    justify-content: center;
+    font-size: 1.5vw;
+}
+
+.membro {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.foto-membro {
+    height: 13vh;
+    width: 14vh;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.foto-membro img {
+    height: 100%;
+    width: 100%;
+}
+
+.foto-membro:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.menu-hamburguer {
+  display: none;
+}
+
+.menu-hamburguer {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 5px;
+  width: 28px;
+  height: 20px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.menu-hamburguer span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: #f1f1f1;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+#login {
+    display: none;
+}
+
+
+
+#fecharMenu {
+ display: none;
+}
+.quem-somos-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3vw;
+    width: 100%;
+    margin-top: -5vw;
+}
+
+.container2 {
+    background-color: #d6edb1;
+    border-radius: 2vw;
+    padding: 3vw 4vw;
+    width: 55%;
+    margin: 0;
+}
+
+.imagem-logo img {
+    height: 150px;
+    width: auto;
+    border-radius: #0A1F44;
+}
+
+.servico-cards {
+    display: flex;
+    gap: 2vw;
+    justify-content: center;
+    width: 80%;
+}
+
+.servico-card {
+    background-color:#d6edb1;
+    border-radius: 1.5vw;
+    padding: 2vw;
+    flex: 1;
+    color: #0A1F44;
+}
+
+.servico-card h3 {
+    font-size: 1.5vw;
+    font-weight: 700;
+    margin-bottom: 1vw;
+   
+}
+
+.servico-card p {
+    font-size: 1.2vw;
+    width: 100%;
+     color: #000000;
+}
+
+.logo .logo-mobile{
+    display: none;
+}
+
+.icone1 img,
+.icone2 img,
+.icone3 img{
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
